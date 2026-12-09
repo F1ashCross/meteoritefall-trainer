@@ -1,0 +1,6 @@
+save_backups/
+*.gcdata
+*.bak
+*.zip
+.DS_Store
+Thumbs.db
